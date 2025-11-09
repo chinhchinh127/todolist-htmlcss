@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.todo {
+    display: flex;
+    justify-content: center;
+    background: #984063;
+    width: 100vw;
+    height: 100vh;
+}
+
+.main-content {
+    width: 1140px;
+    max-width: calc(100% - 48px);
+    height: 100%; /* Bắt buộc: để .content được căn giữa chính xác */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.todo .main-content {
+}
+
+.todo .content {
+    padding: 100px 60px;
+    background-color: #fff;
+    border-radius: 12px;
+}
+
+.todo .title {
+    /* display: block; */
+    font-size: 3rem;
+    font-weight: bold;
+    margin-left: 70px;
+}
+
+.todo .input {
+    margin-top: 20px;
+    width: 100%;
+    height: 35px;
+}
+
+.todo .input:active {
+    border: 5px solid #ccc;
+}
+
+.todo .add-task {
+    display: inline-block;
+    width: 100%;
+    height: 25px;
+    margin-top: 10px;
+    background: #dd83e0;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.todo .add-task a {
+    color: #fff;
+}
+
+.todo .add-task a:hover {
+    color: #ddd;
+}
+
+.todo .item {
+    margin-top: 10px;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.todo .item .cta {
+    padding: 2px;
+}
+
+.todo .cta .submit-edit {
+    border: none;
+    background-color: #97ffff;
+    cursor: pointer;
+    padding: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    color: #8b4513;
+}
+
+.todo .cta .submit-delete {
+    border: none;
+    background-color: red;
+    cursor: pointer;
+    padding: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    color: #fff;
+}
